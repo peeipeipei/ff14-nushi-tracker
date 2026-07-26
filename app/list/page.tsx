@@ -66,6 +66,9 @@ export default function ListPage() {
             <Link href="/" className="text-moonlight-dim underline hover:text-moonlight">
               ← トラッカーに戻る
             </Link>
+            <Link href="/bait" className="text-moonlight-dim underline hover:text-moonlight">
+              🎣 餌別
+            </Link>
             <Link
               href="/achievements"
               className="text-moonlight-dim underline hover:text-moonlight"
