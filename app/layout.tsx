@@ -7,6 +7,15 @@ const SITE_URL = "https://ff14-nushi-tracker.vercel.app";
 const SITE_DESC =
   "アチーブメント「太公望」を目指すヌシ釣り支援ツール。エオルゼア時間と天候予測から、ヌシ(伝説の魚)が次に釣れる時間帯をリアルタイムで表示します。";
 
+/**
+ * Google Search Console の所有権確認コード。
+ * Search Console でプロパティを追加 → HTMLタグ方式を選ぶと
+ * <meta name="google-site-verification" content="XXXX"> が表示されるので、
+ * その content の値だけをここに入れてデプロイすれば確認が通る。
+ * 空文字のうちは meta タグを出力しない。
+ */
+const GOOGLE_SITE_VERIFICATION = "";
+
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
@@ -59,6 +68,9 @@ export const metadata: Metadata = {
     description: SITE_DESC,
   },
   manifest: "/manifest.webmanifest",
+  ...(GOOGLE_SITE_VERIFICATION
+    ? { verification: { google: GOOGLE_SITE_VERIFICATION } }
+    : {}),
   appleWebApp: {
     capable: true,
     title: "太公望への道",
