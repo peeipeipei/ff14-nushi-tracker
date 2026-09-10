@@ -23502,7 +23502,7 @@
   "zoneName": "Kozama'uka",
   "zoneNameJa": "コザマル・カ",
   "territoryId": 1188,
-  "startHour": 12,
+  "startHour": 13,
   "endHour": 15,
   "weatherSet": [
    8
@@ -23518,8 +23518,8 @@
   "fishEyesApplicable": false,
   "intuition": true,
   "patch": 7.55,
-  "uptime": 0.08,
-  "effectiveUptime": 0.08,
+  "uptime": 0.06,
+  "effectiveUptime": 0.06,
   "gatedByIntuition": false
  },
  {
